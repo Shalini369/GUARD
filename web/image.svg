@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#99e2d1"/><stop offset="1" stop-color="#e3fff3"/></linearGradient><clipPath id="c"><rect x="37" y="20" width="89" height="61" rx="6"/></clipPath></defs>
+<ellipse cx="80" cy="90" rx="47" ry="5" fill="#cde9dc"/>
+<rect x="30" y="14" width="95" height="67" rx="10" transform="rotate(10 78 47)" fill="#a1dfca" stroke="#459c85"/>
+<g transform="rotate(-8 80 50)"><rect x="32" y="15" width="99" height="71" rx="10" fill="white" stroke="#369681" stroke-width="1.4"/>
+<g clip-path="url(#c)"><path fill="url(#sky)" d="M37 20h89v61H37z"/><circle cx="102" cy="37" r="9" fill="#fff4bb"/><path fill="#64bca1" d="M32 66 58 39Q62 35 67 41L107 83H32"/><path fill="#26967a" d="M33 82 87 49Q91 46 96 51L133 82"/><path d="M35 58Q58 52 81 70Q105 54 129 53V84H35" fill="#087760"/><path fill="#0b5349" d="M65 84Q101 59 130 64V84"/></g></g>
+<path fill="#30ac8c" d="m20 22 2 7 7 2-7 2-2 7-2-7-7-2 7-2zm120 34 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="131" cy="10" r="2.5" fill="#6bc3a5"/></svg>
